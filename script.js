@@ -61,5 +61,3 @@ document.addEventListener('click',event=>{
  document.querySelectorAll('.planet-note').forEach(note=>note.hidden=true);
  document.querySelectorAll('.node').forEach(button=>button.setAttribute('aria-expanded','false'));
 });
-
-(()=>{const key='tracy-exploration-likes';let count=0;try{const saved=Number(localStorage.getItem(key));if(Number.isSafeInteger(saved)&&saved>=0)count=saved}catch{}const output=document.querySelector('#like-number');output.textContent=count.toLocaleString();document.querySelector('#spark').addEventListener('click',()=>{count++;output.textContent=count.toLocaleString();try{localStorage.setItem(key,String(count))}catch{}})})();
